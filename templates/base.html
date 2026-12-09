@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bite Restaurant</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<header>
+    <div class="brand">GREEN <span>BITE</span></div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/menu/">Menu</a>
+        <a href="/administration/">Administration</a>
+        <a href="/contact/">Contact Us</a>
+    </nav>
+</header>
+{% block content %}{% endblock %}
+<footer>© 2026 Green Bite Restaurant | Designed by Abi Ram</footer>
+</body>
+</html>

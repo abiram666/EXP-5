@@ -1,0 +1,22 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#fffdf8;color:#26352d;line-height:1.6}
+header{height:auto;min-height:76px;padding:16px 8%;display:flex;align-items:center;justify-content:space-between;background:#173f35;color:white}
+.brand{font-size:25px;font-weight:bold;letter-spacing:2px}.brand span{color:#f4bd62}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:15px}nav a:hover{color:#f4bd62}
+.hero{min-height:440px;display:flex;align-items:center;padding:60px 10%;background:linear-gradient(90deg,rgba(13,43,34,.92),rgba(13,43,34,.35)),url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80") center/cover}
+.hero-text{color:white;max-width:520px}.tag{color:#f4bd62;letter-spacing:3px;font-size:13px;font-weight:bold}
+.hero h1{font-size:58px;line-height:1.1;margin:15px 0}.hero h1 span{color:#f4bd62}.hero-text>p:not(.tag){margin-bottom:25px}
+.btn{display:inline-block;background:#f4bd62;color:#173f35;padding:12px 23px;border-radius:4px;text-decoration:none;font-weight:bold}
+.welcome{text-align:center;padding:55px 8%}.welcome h2,.page-heading h1{font-size:34px;color:#173f35}.welcome>p{max-width:650px;margin:10px auto 30px}
+.features{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}.features div{background:#f2f5ed;padding:22px;min-width:190px;border-radius:8px}.features b{color:#28634e}
+.page-heading{text-align:center;padding:48px 15px 25px}.page-heading p{color:#65756b}
+.food-grid,.staff-grid{padding:20px 8% 65px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.food-card,.staff-card{background:white;border:1px solid #e6e9e1;border-radius:9px;padding:22px;text-align:center;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.food-icon{font-size:35px}.food-card h3,.staff-card h3{color:#1d4d3d;margin:8px 0}.food-card strong{display:block;color:#b87920;margin-top:8px;font-size:18px}
+.staff-card{padding:25px}.portrait{width:112px;height:112px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,#d9a77d,#6c9b7c);display:flex;align-items:center;justify-content:center;border:5px solid #edf3e9}
+.portrait span{font-size:27px;font-weight:bold;color:white}
+.contact-box{max-width:760px;margin:15px auto 70px;padding:35px;background:#f2f5ed;border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.contact-box h2{font-size:19px;color:#28634e;margin-bottom:5px}
+footer{text-align:center;background:#173f35;color:white;padding:18px;font-size:14px}
+@media(max-width:700px){header{flex-direction:column;gap:12px}nav{justify-content:center;gap:14px}.hero{min-height:380px;padding:40px 7%}.hero h1{font-size:43px}.food-grid,.staff-grid{grid-template-columns:1fr 1fr;padding-left:5%;padding-right:5%}.contact-box{margin:15px 5% 50px;grid-template-columns:1fr}}
+@media(max-width:450px){.food-grid,.staff-grid{grid-template-columns:1fr}}
