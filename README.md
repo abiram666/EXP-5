@@ -178,6 +178,7 @@ Publish the website in Localhost.
 ```
 
 ## OUTPUT:
+<img width="1337" height="897" alt="image" src="https://github.com/user-attachments/assets/82a0e4fe-b2a8-4fdc-9d21-e9bc081cb332" />
 
 
 ## RESULT:
